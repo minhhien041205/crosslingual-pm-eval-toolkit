@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crosslingual-pm-eval-toolkit"
+version = "0.1.0"
+description = "Zero-dependency scientific evaluation toolkit for paired cluster bootstrap, fail-closed pre-registration protocol locks, multi-rater QA agreement, and multi-seed collapse diagnostics."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Nguyen Minh Hien" }
+]
+keywords = [
+    "process-mining",
+    "cross-lingual-nlp",
+    "cluster-bootstrap",
+    "reproducibility",
+    "cohen-kappa",
+    "evaluation",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+crosslingual-pm-eval = "crosslingual_pm_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
